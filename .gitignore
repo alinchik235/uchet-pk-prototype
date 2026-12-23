@@ -1,1 +1,26 @@
-тут что-то  будет
+# Зависимости
+node_modules/
+
+# Результаты сборки frontend и Electron
+dist/
+dist-electron/
+release/
+
+# Логи и кэш инструментов
+*.log
+npm-debug.log*
+.vite/
+.eslintcache
+
+# Переменные окружения и локальные настройки
+.env
+.env.*
+!.env.example
+*.local
+
+# Файлы IDE и ОС
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

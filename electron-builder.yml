@@ -1,0 +1,30 @@
+appId: ru.uchetpk.app
+productName: УчетПК
+copyright: Copyright © 2026 alinchik235
+
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - dist/**
+  - dist-electron/**
+  - package.json
+
+asar: true
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: UchetPK-Setup-${version}.${ext}
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: УчетПК
+  uninstallDisplayName: УчетПК

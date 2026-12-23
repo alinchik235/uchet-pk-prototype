@@ -1,0 +1,67 @@
+:root {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1c2434;
+  background-color: #f4f6fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body {
+  background: linear-gradient(160deg, #eef3fb 0%, #f7f9fc 55%, #e9eef7 100%);
+}
+
+.home-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 32px;
+}
+
+.home-page__card {
+  width: 100%;
+  max-width: 640px;
+  padding: 48px 40px;
+  text-align: center;
+  background-color: #ffffff;
+  border: 1px solid #dde4ef;
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(28, 36, 52, 0.08);
+}
+
+.app-header__title {
+  margin: 0;
+  font-size: 44px;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  color: #163a6b;
+}
+
+.app-header__subtitle {
+  margin: 12px 0 0;
+  font-size: 17px;
+  color: #4a5870;
+}
+
+.home-page__note {
+  margin: 28px 0 0;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #6b7891;
+  border-top: 1px solid #e7ecf4;
+}
