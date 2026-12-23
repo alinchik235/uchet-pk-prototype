@@ -73,7 +73,8 @@
 
 ```bash
 npm install
-npm run dev      # разработка: Vite + Electron
-npm run build    # проверка типов и сборка
-npm run build:exe
+npm run dev            # разработка: Vite + Electron
+npm run build          # проверка типов и сборка
+npm run build:portable # переносимое приложение одним .exe (без установки)
+npm run build:exe      # установщик Windows
 ```

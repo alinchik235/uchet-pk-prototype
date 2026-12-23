@@ -75,11 +75,15 @@
 | `npm run build:electron` | Скомпилировать код Electron в `dist-electron/` |
 | `npm run build:dir` | Собрать распакованное приложение в `release/win-unpacked/` |
 | `npm run build:exe` | Собрать установщик Windows `release/UchetPK-Setup-<версия>.exe` |
+| `npm run build:portable` | Собрать переносимое приложение `release/UchetPK-Portable-<версия>.exe` (не требует установки) |
 | `npm run typecheck` | Проверить типы TypeScript |
 
 ## Сборка Windows-приложения
 
-Сборка выполняется на Windows командой `npm run build:exe`. Готовый установщик появляется в каталоге `release/`.
+Сборка выполняется на Windows. Готовые файлы появляются в каталоге `release/`:
+
+- `npm run build:portable` — переносимое приложение одним `.exe` (`UchetPK-Portable-<версия>.exe`), запускается сразу без установки;
+- `npm run build:exe` — установщик Windows (`UchetPK-Setup-<версия>.exe`).
 
 ## Безопасность Electron
 

@@ -28,3 +28,6 @@ nsis:
   createStartMenuShortcut: true
   shortcutName: УчетПК
   uninstallDisplayName: УчетПК
+
+portable:
+  artifactName: UchetPK-Portable-${version}.${ext}
